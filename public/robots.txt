@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://sparkntidy.com/sitemap.xml
+
+# Prevent bots from crawling the admin dashboard
+Disallow: /login
+Disallow: /dashboard

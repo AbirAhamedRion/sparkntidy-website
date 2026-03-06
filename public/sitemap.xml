@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+    <!-- 1. HOME PAGE (Maximum Priority) -->
+    <!-- Changefreq set to 'daily' to ensure Google catches your seasonal offer bar updates -->
+    <url>
+        <loc>https://sparkntidy.com/</loc>
+        <lastmod>2024-05-20T08:00:00+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>1.00</priority>
+        <!-- Image SEO Integration for Hero Banner -->
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1581578731117-10d52143b0e8</image:loc>
+            <image:title>SparkNtidy Professional Cleaning Sydney</image:title>
+            <image:caption>Premium luxury house cleaning and bond cleaning services in Rhodes, Sydney</image:caption>
+        </image:image>
+    </url>
+
+    <!-- 2. SERVICES PAGE (High Priority for 'Cleaning Services' Keywords) -->
+    <url>
+        <loc>https://sparkntidy.com/services</loc>
+        <lastmod>2024-05-20T08:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.90</priority>
+        <!-- Indexing Service Cards for Rich Snippets -->
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1527515545081-5db817172677</image:loc>
+            <image:title>End of Lease Cleaning Sydney</image:title>
+            <image:caption>100% Bond Back Guarantee cleaning checklist in action</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1581578731117-10d52143b0e8</image:loc>
+            <image:title>Deep Cleaning Services</image:title>
+            <image:caption>Thorough detailed spring cleaning for Sydney homes</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1558317374-a354d5f6d4da</image:loc>
+            <image:title>Carpet Steam Cleaning</image:title>
+            <image:caption>Professional hot water extraction for carpets and rugs</image:caption>
+        </image:image>
+    </url>
+
+    <!-- 3. ABOUT US PAGE (Trust & Authority Building) -->
+    <url>
+        <loc>https://sparkntidy.com/about</loc>
+        <lastmod>2024-05-20T08:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1556911220-e15b29be8c8f</image:loc>
+            <image:title>SparkNtidy Team</image:title>
+            <image:caption>Our fully insured and police-checked cleaning professionals</image:caption>
+        </image:image>
+    </url>
+
+    <!-- 4. CONTACT PAGE (Crucial for Local SEO & Google Maps Verification) -->
+    <url>
+        <loc>https://sparkntidy.com/contact</loc>
+        <lastmod>2024-05-20T08:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+    </url>
+
+</urlset>

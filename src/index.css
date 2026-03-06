@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth scrolling for anchor links & Standard scrollbars */
+html {
+    scroll-behavior: smooth;
+    /* Firefox scrollbar styling */
+    scrollbar-width: thin;
+    scrollbar-color: #93c5fd transparent; /* Light blue thumb, transparent track */
+}
+
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* --- Custom Webkit Scrollbar (Chrome, Safari, Edge) --- */
+/* Applies to the whole website and any scrollable internal sections (like modals or sidebars) */
+
+::-webkit-scrollbar {
+    width: 4px;  /* Very thin vertical scrollbar */
+    height: 4px; /* Very thin horizontal scrollbar */
+}
+
+::-webkit-scrollbar-track {
+    background: transparent; /* Clean, invisible track */
+}
+
+::-webkit-scrollbar-thumb {
+    background: #93c5fd; /* Tailwind's blue-300 (Light Blue) */
+    border-radius: 10px; /* Fully rounded edges */
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #60a5fa; /* Slightly darker blue on hover (Tailwind blue-400) */
+}
